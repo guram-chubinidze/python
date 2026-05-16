@@ -34,6 +34,5 @@ print( type(str_15) ) # <class 'dict'>
 print( type(str_16) ) # <class 'set'>
 print( type(str_17) ) # <class 'frozenset'>
 
-#print_(list(str_17))  # TypeError: 'set' object is not subscriptable
-
-#print(list(str_15)[0])  
+str_14[0]   = 5
+print(str_14)
