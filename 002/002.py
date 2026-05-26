@@ -79,3 +79,29 @@
 # b["val"] = 99
 # print(a["val"]) # 1    
 # print(b["val"]) # 99 
+from typing import List
+
+
+
+
+def twoSum(self, nums: List[int], target: int) -> List[int]:            
+        lastEl = 0
+        idx = 0
+        res = []
+        if type(nums) != list or len(nums) < 1:
+            return res
+        for i in nums:     
+         if i < target:         
+           if lastEl +i == target:            
+            res.append(idx-1)
+            res.append(idx)
+            return res
+         idx+=1
+         lastEl = i 
+        #
+        del nums[0]
+        self.twoSum(self,nums,target)
+       
+
+
+print(twoSum(None,[3,2,3],6))        
